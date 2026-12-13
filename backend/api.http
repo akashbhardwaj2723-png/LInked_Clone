@@ -1,0 +1,109 @@
+POST http://localhost:8080/register
+Content-Type: application/json
+
+{
+  "userName": "Simran1234",
+  "name": "Simaran ji",
+  "password": "sm@123",
+  "email": "simranji@gmail.com"
+}
+###
+POST http://localhost:8080/login
+Content-Type: application/json
+
+{
+  "password": "sm@123",
+  "email": "simranji@gmail.com"
+}
+###
+GET  http://localhost:8080/get_user_and_profile
+Content-Type: application/json
+
+{
+  "token":"d3bec559a86b4c87bfd7ecafa26a2a46418d5937b3298b5cf7389f471a82143a"
+}
+###
+
+POST  http://localhost:8080/update_profile_data
+Content-Type: application/json
+
+{
+  "token": "63bc35f26ca42724b6809159660f74f82c944b2bf0e9eb6a5acfafc9f83bf758",
+  "bio": "Hai I Am Akash current Time Learning SoftWare Devoloper ",
+  "currentPost": "Developer Mind Change",
+  "pastWork": [
+    {
+      "company": "google",
+      "position": "CTO",
+      "years": "1+"
+    }
+  ],
+  "education": [
+    {
+      "school": "IIIT",
+      "degree": "Bsc.Tech",
+      "fieldsOfStudy": "Computer Application",
+      "years": "2015-2026"
+    }
+  ]
+}
+
+###
+GET  http://localhost:8080/user/get_all_users
+
+
+
+////// second user
+###
+POST http://localhost:8080/register
+Content-Type: application/json
+
+{
+  "userName": "akashroy",
+  "name": "Ak soft Developer",
+  "password": "ak@1234",
+  "email": "akash1234@gmail.com"
+}
+###
+POST http://localhost:8080/login
+Content-Type: application/json
+
+{
+  "password": "ak@1234",
+  "email": "akash1234@gmail.com"
+}
+###
+GET  http://localhost:8080/get_user_and_profile
+Content-Type: application/json
+
+{
+  "token":"43096f7651851ce5eeb2a36d52904e8db8f755670ab9d255562837295cd535cb"
+}
+###
+
+POST  http://localhost:8080/update_profile_data
+Content-Type: application/json
+
+{
+  "token": "43096f7651851ce5eeb2a36d52904e8db8f755670ab9d255562837295cd535cb",
+  "bio": "Full Stack Developer passionate about building web applications.",
+  "currentPost": "CTO",
+  "pastWork": [
+    {
+      "company": "google",
+      "position": "CTO",
+      "years": "3+"
+    }
+  ],
+  "education": [
+    {
+      "school": "DR.Ghanshyam Singh Pg Collage",
+      "degree": "BCA",
+      "fieldsOfStudy": "Computer Science",
+      "years": "2015-2026"
+    }
+  ]
+}
+
+###
+GET  http://localhost:8080/user/get_all_users
