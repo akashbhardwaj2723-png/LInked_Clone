@@ -1,0 +1,71 @@
+.container {
+  padding: 1rem;
+  background-color: rgb(89, 10, 162);
+  color: white;
+  margin-bottom: 10px;
+}
+
+.navBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navBar h1 {
+  cursor: pointer;
+}
+
+.navBarOptionContainer {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.profileBtn {
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.joinBtn {
+  width: 100px;
+  margin-top: 10px;
+  padding: 0.5rem;
+  background-color: rgb(36, 10, 230);
+  color: white;
+  border-radius: 0.7rem;
+  cursor: pointer;
+  text-align: center;
+}
+
+.logoutBtn {
+  background-color: red;
+  color: white;
+  padding: 0.4rem 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  .container {
+    padding: 0.8rem;
+  }
+
+  .navBar h1 {
+    font-size: 1.3rem;
+  }
+
+  .navBarOptionContainer {
+    gap: 10px;
+  }
+
+  .joinBtn {
+    width: auto;
+    margin-top: 0;
+    padding: 0.4rem 0.7rem;
+  }
+
+  .logoutBtn {
+    padding: 0.3rem 0.6rem;
+  }
+}

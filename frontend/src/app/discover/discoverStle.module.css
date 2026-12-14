@@ -1,0 +1,51 @@
+.allUserProfile {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1.4rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.userCard {
+  display: flex;
+  gap: 1.2rem;
+  align-items: center;
+  width: 100%;
+  max-width: 700px;
+  box-sizing: border-box;
+  cursor: pointer;
+  padding: 1.2rem;
+  box-shadow: 10px 10px 10px 0px rgba(53, 51, 51, 0.1);
+}
+
+.userCard > img {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .userCard {
+    max-width: 95%;
+    padding: 1rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .userCard {
+    width: 100%;
+    gap: 0.8rem;
+    padding: 0.8rem;
+  }
+
+  .userCard > img {
+    width: 50px;
+    height: 50px;
+  }
+}
