@@ -23,15 +23,14 @@ app.use(express.urlencoded({ extended: true }));
 app.use("/uplodes",express.static("uplodes"));
 
 
-
+app.get("/", (req, res) => {
+    res.redirect("https://l-inked-clone.vercel.app/");
+});
 // Routes
 app.use( postRoutes);
 app.use(userRoute)
 
-// Home route
-app.get("/", (req, res) => {
-    res.redirect("https://l-inked-clone.vercel.app/");
-});
+
 
 // // Home route
 // app.get("/", (req, res) => {
