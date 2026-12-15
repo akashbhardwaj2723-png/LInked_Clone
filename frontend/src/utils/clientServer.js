@@ -6,4 +6,5 @@ const clientServer = axios.create({
   baseURL: Base_url,
 });
 
+console.log("API BASE URL:", clientServer.defaults.baseURL);
 export default clientServer;
