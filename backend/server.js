@@ -30,7 +30,7 @@ app.use(userRoute)
 
 // Home route
 app.get("/", (req, res) => {
-    res.redirect("https://YOUR-FRONTEND-URL");
+    res.redirect("https://l-inked-clone.vercel.app/");
 });
 
 // // Home route
