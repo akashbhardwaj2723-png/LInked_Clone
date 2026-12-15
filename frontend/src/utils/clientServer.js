@@ -1,7 +1,7 @@
 
 import axios from "axios";
 
-export const Base_url =  "http://localhost:8080";
+export const Base_url = "https://your-backend.onrender.com";
 const clientServer = axios.create({
   baseURL: Base_url,
 });
