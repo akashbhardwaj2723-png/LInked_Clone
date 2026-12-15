@@ -37,12 +37,12 @@ app.use(userRoute)
 //     res.status(200).send("Server Started Successfully!");
 // });
 
-const Port = process.env.Port || 3000;
+const PORT = process.env.Port || 3000;
 const mongo_url = process.env.Mongo_Url;
 
 const start = async () => {
-    app.listen(Port, () => {
-        console.log(`Server Started Successfully Port Number: ${Port}`);
+    app.listen(PORT, () => {
+        console.log(`Server Started Successfully Port Number: ${PORT}`);
     });
 
     try {
